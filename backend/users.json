@@ -1,0 +1,34 @@
+[
+  {
+    "email": "test@example.com",
+    "password": "password123",
+    "name": "Test User"
+  },
+  {
+    "email": "verifier@test.com",
+    "password": "password123",
+    "name": "Browser Verifier"
+  },
+  {
+    "email": "supriya@wattmonk.com",
+    "password": "123456",
+    "name": "supriya "
+  },
+  {
+    "email": "prakriti@gmail.com",
+    "password": "1234566767",
+    "name": "prakriti"
+  },
+  {
+    "email": "roshni@ch.com",
+    "password": "Roshni08",
+    "name": "ROSHNI",
+    "contactNumber": "+919821328067"
+  },
+  {
+    "email": "roshni@fg.com",
+    "password": "roshni",
+    "name": "ROSHNI",
+    "contactNumber": "+919821328067"
+  }
+]

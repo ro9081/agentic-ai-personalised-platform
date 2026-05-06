@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+python-dotenv
+pinecone
+httpx
+python-pptx
+python-multipart
+pydantic
+fastapi-mail
+jinja2
+sqlalchemy
